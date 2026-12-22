@@ -1,0 +1,18 @@
+{'sampler': 'DDIM', 'steps': 50, 'w': 0, 'n_images': 500, 'time_s': 149.27, 'ms_per_image': 298.54, 'nfe': 50, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 50, 'w': 1, 'n_images': 500, 'time_s': 164.16, 'ms_per_image': 328.33, 'nfe': 50, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 50, 'w': 2, 'n_images': 500, 'time_s': 327.38, 'ms_per_image': 654.76, 'nfe': 100, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 50, 'w': 3, 'n_images': 500, 'time_s': 299.97, 'ms_per_image': 599.94, 'nfe': 100, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 50, 'w': 5, 'n_images': 500, 'time_s': 285.05, 'ms_per_image': 570.1, 'nfe': 100, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 50, 'w': 7, 'n_images': 500, 'time_s': 270.03, 'ms_per_image': 540.06, 'nfe': 100, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 10, 'w': 1, 'n_images': 500, 'time_s': 26.57, 'ms_per_image': 53.13, 'nfe': 10, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 20, 'w': 1, 'n_images': 500, 'time_s': 51.49, 'ms_per_image': 102.98, 'nfe': 20, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 10, 'w': 1, 'n_images': 500, 'time_s': 25.86, 'ms_per_image': 51.72, 'nfe': 10, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 20, 'w': 1, 'n_images': 500, 'time_s': 52.21, 'ms_per_image': 104.43, 'nfe': 20, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 50, 'w': 1, 'n_images': 500, 'time_s': 132.08, 'ms_per_image': 264.17, 'nfe': 50, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 10, 'w': 3, 'n_images': 500, 'time_s': 53.9, 'ms_per_image': 107.81, 'nfe': 20, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDIM', 'steps': 20, 'w': 3, 'n_images': 500, 'time_s': 104.17, 'ms_per_image': 208.33, 'nfe': 40, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 10, 'w': 3, 'n_images': 500, 'time_s': 53.06, 'ms_per_image': 106.11, 'nfe': 20, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 20, 'w': 3, 'n_images': 500, 'time_s': 104.85, 'ms_per_image': 209.7, 'nfe': 40, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 50, 'w': 3, 'n_images': 500, 'time_s': 304.68, 'ms_per_image': 609.36, 'nfe': 100, 'device': 'cpu', 'threads': 10, 'seed': 0}
+{'sampler': 'DDPM', 'steps': 1000, 'w': 1, 'n_images': 500, 'time_s': 7989.91, 'ms_per_image': 15979.82, 'nfe': 1000, 'device': 'cpu', 'threads': 10, 'seed': 0}
+Terminé.

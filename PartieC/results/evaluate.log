@@ -1,0 +1,25 @@
+Référence réelle : 10000 images de test | précision du classifieur : 0.9364 | diversité réelle (50/classe) : 25.713
+PartieC\evaluate.py:74: DeprecationWarning: The `disp` argument is deprecated and will be removed in SciPy 1.18.0.
+  covmean, _ = linalg.sqrtm(s1 @ s2, disp=False)
+PartieC\evaluate.py:74: LinAlgWarning: Matrix is singular. The result might be inaccurate or the array might not have a square root.
+  covmean, _ = linalg.sqrtm(s1 @ s2, disp=False)
+Planchers (images réelles vs réelles) : {'fid_inception_test_halves': 5.1, 'fid_inception_test_subset': 28.12, 'kid_inception_x1000_test_subset': -0.04, 'fid_fashion_test_subset': 19.04}
+{'sampler': 'DDIM', 'steps': 10, 'w': 1, 'n_images': 500, 'nfe': 10, 'time_s_100img': None, 'ms_per_image': 53.13, 'accuracy': 0.906, 'fid_inception': 37.89, 'kid_inception_x1000': 7.97, 'kid_std_x1000': 1.44, 'fid_fashion': 41.09, 'diversity': 24.512}
+{'sampler': 'DDIM', 'steps': 10, 'w': 3, 'n_images': 500, 'nfe': 20, 'time_s_100img': None, 'ms_per_image': 107.81, 'accuracy': 1.0, 'fid_inception': 44.91, 'kid_inception_x1000': 9.19, 'kid_std_x1000': 1.4, 'fid_fashion': 120.47, 'diversity': 19.229}
+{'sampler': 'DDIM', 'steps': 20, 'w': 1, 'n_images': 500, 'nfe': 20, 'time_s_100img': None, 'ms_per_image': 102.98, 'accuracy': 0.894, 'fid_inception': 34.16, 'kid_inception_x1000': 5.09, 'kid_std_x1000': 1.09, 'fid_fashion': 28.74, 'diversity': 25.647}
+{'sampler': 'DDIM', 'steps': 20, 'w': 3, 'n_images': 500, 'nfe': 40, 'time_s_100img': None, 'ms_per_image': 208.33, 'accuracy': 1.0, 'fid_inception': 40.92, 'kid_inception_x1000': 7.34, 'kid_std_x1000': 1.23, 'fid_fashion': 106.89, 'diversity': 20.186}
+{'sampler': 'DDIM', 'steps': 50, 'w': 0, 'n_images': 500, 'nfe': 50, 'time_s_100img': None, 'ms_per_image': 298.54, 'accuracy': 0.08, 'fid_inception': 38.03, 'kid_inception_x1000': 7.69, 'kid_std_x1000': 1.53, 'fid_fashion': 124.49, 'diversity': 41.034}
+{'sampler': 'DDIM', 'steps': 50, 'w': 1, 'n_images': 500, 'nfe': 50, 'time_s_100img': None, 'ms_per_image': 328.33, 'accuracy': 0.892, 'fid_inception': 32.48, 'kid_inception_x1000': 3.49, 'kid_std_x1000': 0.83, 'fid_fashion': 25.6, 'diversity': 26.032}
+{'sampler': 'DDIM', 'steps': 50, 'w': 2, 'n_images': 500, 'nfe': 100, 'time_s_100img': None, 'ms_per_image': 654.76, 'accuracy': 0.994, 'fid_inception': 34.15, 'kid_inception_x1000': 4.45, 'kid_std_x1000': 1.03, 'fid_fashion': 46.71, 'diversity': 22.057}
+{'sampler': 'DDIM', 'steps': 50, 'w': 3, 'n_images': 500, 'nfe': 100, 'time_s_100img': None, 'ms_per_image': 599.94, 'accuracy': 1.0, 'fid_inception': 38.18, 'kid_inception_x1000': 5.7, 'kid_std_x1000': 1.08, 'fid_fashion': 94.22, 'diversity': 20.646}
+{'sampler': 'DDIM', 'steps': 50, 'w': 5, 'n_images': 500, 'nfe': 100, 'time_s_100img': None, 'ms_per_image': 570.1, 'accuracy': 1.0, 'fid_inception': 42.99, 'kid_inception_x1000': 6.49, 'kid_std_x1000': 1.09, 'fid_fashion': 166.52, 'diversity': 20.425}
+{'sampler': 'DDIM', 'steps': 50, 'w': 7, 'n_images': 500, 'nfe': 100, 'time_s_100img': None, 'ms_per_image': 540.06, 'accuracy': 1.0, 'fid_inception': 45.2, 'kid_inception_x1000': 6.47, 'kid_std_x1000': 1.03, 'fid_fashion': 214.55, 'diversity': 20.389}
+{'sampler': 'DDPM', 'steps': 1000, 'w': 1, 'n_images': 500, 'nfe': 1000, 'time_s_100img': None, 'ms_per_image': 15979.82, 'accuracy': 0.91, 'fid_inception': 32.75, 'kid_inception_x1000': 2.72, 'kid_std_x1000': 0.84, 'fid_fashion': 17.94, 'diversity': 25.216}
+{'sampler': 'DDPM', 'steps': 10, 'w': 1, 'n_images': 500, 'nfe': 10, 'time_s_100img': None, 'ms_per_image': 51.72, 'accuracy': 0.922, 'fid_inception': 44.08, 'kid_inception_x1000': 11.86, 'kid_std_x1000': 1.86, 'fid_fashion': 66.09, 'diversity': 22.392}
+{'sampler': 'DDPM', 'steps': 10, 'w': 3, 'n_images': 500, 'nfe': 20, 'time_s_100img': None, 'ms_per_image': 106.11, 'accuracy': 1.0, 'fid_inception': 50.17, 'kid_inception_x1000': 11.33, 'kid_std_x1000': 1.42, 'fid_fashion': 168.85, 'diversity': 18.523}
+{'sampler': 'DDPM', 'steps': 20, 'w': 1, 'n_images': 500, 'nfe': 20, 'time_s_100img': None, 'ms_per_image': 104.43, 'accuracy': 0.926, 'fid_inception': 42.12, 'kid_inception_x1000': 10.37, 'kid_std_x1000': 1.44, 'fid_fashion': 55.7, 'diversity': 23.986}
+{'sampler': 'DDPM', 'steps': 20, 'w': 3, 'n_images': 500, 'nfe': 40, 'time_s_100img': None, 'ms_per_image': 209.7, 'accuracy': 0.998, 'fid_inception': 46.4, 'kid_inception_x1000': 10.02, 'kid_std_x1000': 1.27, 'fid_fashion': 166.97, 'diversity': 19.094}
+{'sampler': 'DDPM', 'steps': 50, 'w': 1, 'n_images': 500, 'nfe': 50, 'time_s_100img': None, 'ms_per_image': 264.17, 'accuracy': 0.898, 'fid_inception': 36.9, 'kid_inception_x1000': 6.71, 'kid_std_x1000': 1.18, 'fid_fashion': 40.32, 'diversity': 25.093}
+{'sampler': 'DDPM', 'steps': 50, 'w': 3, 'n_images': 500, 'nfe': 100, 'time_s_100img': None, 'ms_per_image': 609.36, 'accuracy': 0.998, 'fid_inception': 42.38, 'kid_inception_x1000': 8.32, 'kid_std_x1000': 1.26, 'fid_fashion': 131.08, 'diversity': 20.656}
+Terminé. Résultats dans PartieC\results
+PIPELINE_DONE
