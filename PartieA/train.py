@@ -1,3 +1,4 @@
+# entraîne le réseau et sauvegarde le modèle
 import os, json, time, copy, argparse
 import torch
 import torch.nn.functional as F

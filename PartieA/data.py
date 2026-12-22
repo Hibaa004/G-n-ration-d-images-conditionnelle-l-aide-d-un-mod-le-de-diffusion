@@ -1,3 +1,4 @@
+# charger et preparer les images de Fashion-MNIST pour l'entrainement et le test
 import torch
 from torch.utils.data import Dataset, DataLoader
 from torchvision import datasets, transforms

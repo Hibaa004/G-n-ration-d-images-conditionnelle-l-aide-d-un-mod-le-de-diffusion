@@ -1,3 +1,4 @@
+# ajout du bruit et du processus forward pour le modèle de diffusion 
 import torch
 
 

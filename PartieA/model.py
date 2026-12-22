@@ -1,3 +1,4 @@
+#definir les blocs résiduels et le modèle UNet pour le modèle de diffusion
 import math
 import torch
 import torch.nn as nn
