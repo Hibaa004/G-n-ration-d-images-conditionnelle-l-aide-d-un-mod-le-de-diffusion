@@ -1,0 +1,18 @@
+{'sampler': 'DDIM', 'steps': 50, 'w': 0, 'nfe': 50, 'n_images': 100, 'repeats': 3, 'time_s': 28.368, 'ms_per_image': 283.68, 'ms_per_nfe_100img': 567.4, 'all_times_s': [28.481, 28.368, 31.009]}
+{'sampler': 'DDIM', 'steps': 50, 'w': 1, 'nfe': 50, 'n_images': 100, 'repeats': 3, 'time_s': 26.937, 'ms_per_image': 269.37, 'ms_per_nfe_100img': 538.7, 'all_times_s': [33.437, 28.503, 26.937]}
+{'sampler': 'DDIM', 'steps': 50, 'w': 2, 'nfe': 100, 'n_images': 100, 'repeats': 3, 'time_s': 51.835, 'ms_per_image': 518.35, 'ms_per_nfe_100img': 518.3, 'all_times_s': [55.682, 51.835, 52.599]}
+{'sampler': 'DDIM', 'steps': 50, 'w': 3, 'nfe': 100, 'n_images': 100, 'repeats': 3, 'time_s': 61.568, 'ms_per_image': 615.68, 'ms_per_nfe_100img': 615.7, 'all_times_s': [61.568, 71.525, 78.658]}
+{'sampler': 'DDIM', 'steps': 50, 'w': 5, 'nfe': 100, 'n_images': 100, 'repeats': 3, 'time_s': 51.551, 'ms_per_image': 515.51, 'ms_per_nfe_100img': 515.5, 'all_times_s': [75.004, 55.722, 51.551]}
+{'sampler': 'DDIM', 'steps': 50, 'w': 7, 'nfe': 100, 'n_images': 100, 'repeats': 3, 'time_s': 58.793, 'ms_per_image': 587.93, 'ms_per_nfe_100img': 587.9, 'all_times_s': [64.675, 58.793, 79.181]}
+{'sampler': 'DDIM', 'steps': 10, 'w': 1, 'nfe': 10, 'n_images': 100, 'repeats': 3, 'time_s': 7.853, 'ms_per_image': 78.53, 'ms_per_nfe_100img': 785.3, 'all_times_s': [11.583, 8.389, 7.853]}
+{'sampler': 'DDIM', 'steps': 20, 'w': 1, 'nfe': 20, 'n_images': 100, 'repeats': 3, 'time_s': 16.92, 'ms_per_image': 169.2, 'ms_per_nfe_100img': 846.0, 'all_times_s': [19.165, 17.376, 16.92]}
+{'sampler': 'DDPM', 'steps': 10, 'w': 1, 'nfe': 10, 'n_images': 100, 'repeats': 3, 'time_s': 6.601, 'ms_per_image': 66.01, 'ms_per_nfe_100img': 660.1, 'all_times_s': [8.273, 6.601, 9.865]}
+{'sampler': 'DDPM', 'steps': 20, 'w': 1, 'nfe': 20, 'n_images': 100, 'repeats': 3, 'time_s': 19.621, 'ms_per_image': 196.21, 'ms_per_nfe_100img': 981.1, 'all_times_s': [19.621, 42.607, 35.077]}
+{'sampler': 'DDPM', 'steps': 50, 'w': 1, 'nfe': 50, 'n_images': 100, 'repeats': 3, 'time_s': 26.431, 'ms_per_image': 264.31, 'ms_per_nfe_100img': 528.6, 'all_times_s': [49.391, 45.702, 26.431]}
+{'sampler': 'DDIM', 'steps': 10, 'w': 3, 'nfe': 20, 'n_images': 100, 'repeats': 3, 'time_s': 10.478, 'ms_per_image': 104.78, 'ms_per_nfe_100img': 523.9, 'all_times_s': [10.603, 10.569, 10.478]}
+{'sampler': 'DDIM', 'steps': 20, 'w': 3, 'nfe': 40, 'n_images': 100, 'repeats': 3, 'time_s': 21.234, 'ms_per_image': 212.34, 'ms_per_nfe_100img': 530.8, 'all_times_s': [21.234, 23.17, 30.231]}
+{'sampler': 'DDPM', 'steps': 10, 'w': 3, 'nfe': 20, 'n_images': 100, 'repeats': 3, 'time_s': 11.849, 'ms_per_image': 118.49, 'ms_per_nfe_100img': 592.4, 'all_times_s': [14.304, 12.548, 11.849]}
+{'sampler': 'DDPM', 'steps': 20, 'w': 3, 'nfe': 40, 'n_images': 100, 'repeats': 3, 'time_s': 24.524, 'ms_per_image': 245.24, 'ms_per_nfe_100img': 613.1, 'all_times_s': [27.012, 25.722, 24.524]}
+{'sampler': 'DDPM', 'steps': 50, 'w': 3, 'nfe': 100, 'n_images': 100, 'repeats': 3, 'time_s': 58.953, 'ms_per_image': 589.53, 'ms_per_nfe_100img': 589.5, 'all_times_s': [63.698, 59.829, 58.953]}
+{'sampler': 'DDPM', 'steps': 1000, 'w': 1, 'nfe': 1000, 'n_images': 100, 'repeats': 2, 'time_s': 808.531, 'ms_per_image': 8085.31, 'ms_per_nfe_100img': 808.5, 'all_times_s': [808.531, 1097.739]}
+Terminé. {'device': 'cpu', 'threads': 10, 'torch': '2.15.0+cpu', 'cpu': 'Intel64 Family 6 Model 154 Stepping 4, GenuineIntel'}
