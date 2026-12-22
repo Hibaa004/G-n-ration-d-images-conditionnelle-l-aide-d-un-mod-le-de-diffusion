@@ -1,0 +1,139 @@
+{
+  "device": "cuda",
+  "n_images": 100,
+  "checkpoint": "/content/Projet/PartieB/../PartieA/checkpoints_full/last.pt",
+  "rows": [
+    {
+      "sampler": "DDPM",
+      "steps": 5,
+      "time_s": 0.117,
+      "ms_per_image": 1.17,
+      "nfe": 5,
+      "tv": 80.011,
+      "rmse_vs_1000": null,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 201.6
+    },
+    {
+      "sampler": "DDPM",
+      "steps": 10,
+      "time_s": 0.226,
+      "ms_per_image": 2.26,
+      "nfe": 10,
+      "tv": 86.898,
+      "rmse_vs_1000": null,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 104.4
+    },
+    {
+      "sampler": "DDPM",
+      "steps": 20,
+      "time_s": 0.458,
+      "ms_per_image": 4.58,
+      "nfe": 20,
+      "tv": 89.158,
+      "rmse_vs_1000": null,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 51.5
+    },
+    {
+      "sampler": "DDPM",
+      "steps": 50,
+      "time_s": 1.158,
+      "ms_per_image": 11.58,
+      "nfe": 50,
+      "tv": 97.365,
+      "rmse_vs_1000": null,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 20.4
+    },
+    {
+      "sampler": "DDPM",
+      "steps": 100,
+      "time_s": 2.32,
+      "ms_per_image": 23.2,
+      "nfe": 100,
+      "tv": 99.762,
+      "rmse_vs_1000": null,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 10.2
+    },
+    {
+      "sampler": "DDPM",
+      "steps": 1000,
+      "time_s": 23.59,
+      "ms_per_image": 235.9,
+      "nfe": 1000,
+      "tv": 106.101,
+      "rmse_vs_1000": null,
+      "s_per_step": 0.024,
+      "speedup_vs_ddpm1000": 1.0
+    },
+    {
+      "sampler": "DDIM",
+      "steps": 5,
+      "time_s": 0.115,
+      "ms_per_image": 1.15,
+      "nfe": 5,
+      "tv": 83.625,
+      "rmse_vs_1000": 0.0895,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 205.1
+    },
+    {
+      "sampler": "DDIM",
+      "steps": 10,
+      "time_s": 0.234,
+      "ms_per_image": 2.34,
+      "nfe": 10,
+      "tv": 93.078,
+      "rmse_vs_1000": 0.0499,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 100.8
+    },
+    {
+      "sampler": "DDIM",
+      "steps": 20,
+      "time_s": 0.469,
+      "ms_per_image": 4.69,
+      "nfe": 20,
+      "tv": 99.665,
+      "rmse_vs_1000": 0.0272,
+      "s_per_step": 0.023,
+      "speedup_vs_ddpm1000": 50.3
+    },
+    {
+      "sampler": "DDIM",
+      "steps": 50,
+      "time_s": 1.187,
+      "ms_per_image": 11.87,
+      "nfe": 50,
+      "tv": 105.642,
+      "rmse_vs_1000": 0.0122,
+      "s_per_step": 0.024,
+      "speedup_vs_ddpm1000": 19.9
+    },
+    {
+      "sampler": "DDIM",
+      "steps": 100,
+      "time_s": 2.382,
+      "ms_per_image": 23.82,
+      "nfe": 100,
+      "tv": 108.484,
+      "rmse_vs_1000": 0.0059,
+      "s_per_step": 0.024,
+      "speedup_vs_ddpm1000": 9.9
+    },
+    {
+      "sampler": "DDIM",
+      "steps": 1000,
+      "time_s": 24.088,
+      "ms_per_image": 240.88,
+      "nfe": 1000,
+      "tv": 111.648,
+      "rmse_vs_1000": 0.0,
+      "s_per_step": 0.024,
+      "speedup_vs_ddpm1000": 1.0
+    }
+  ]
+}
